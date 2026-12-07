@@ -1,0 +1,4 @@
+GAMESTORE - AJUSTE FINAL DE PORTADAS
+
+Las tarjetas de inicio y catálogo tienen una proporción uniforme; las imágenes llenan el marco sin franjas ni deformaciones mediante object-fit: cover. Puede haber un recorte leve de los bordes de la imagen. Se mantienen las portadas completas en el detalle y el resto del diseño, tanto claro como oscuro.
+Se actualizó también el CSS compilado para que no sea necesario ejecutar Vite. No se modificó la base de datos.

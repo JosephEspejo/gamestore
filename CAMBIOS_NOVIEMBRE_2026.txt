@@ -1,0 +1,48 @@
+GAMESTORE - CAMBIOS NOVIEMBRE 2026
+=================================
+
+1. REDISEÑO VISUAL
+- Catálogo ampliado hasta 4 columnas en pantallas grandes.
+- Menos espacios vacíos y nuevas zonas visuales de información.
+- Tarjetas más compactas y con mejor distribución.
+- Inicio ajustado para mostrar más contenido en pantalla.
+- Footer y navegación actualizados.
+
+2. TARJETAS DE JUEGOS
+- Se eliminaron los botones "Ver más" y "Comprar" del catálogo.
+- La portada/tarjeta del juego ahora abre directamente el detalle.
+- La compra se realiza desde la pantalla de detalle del juego.
+- Los administradores conservan Editar y Eliminar.
+
+3. PAGINACIÓN
+- Nueva paginación personalizada inspirada en la referencia enviada.
+- Página activa circular con borde rojo.
+- Flechas circulares y puntos suspensivos.
+- Se aplica también a ventas, clientes y mis compras.
+
+4. TEMA CLARO / OSCURO
+- Botón de cambio de tema en la navegación.
+- Tema oscuro y tema claro.
+- La elección queda guardada en localStorage del navegador.
+- El selector también está disponible en login y registro.
+
+5. LOGIN Y REGISTRO
+- Diseño de pantalla completa con panel visual lateral.
+- Formularios más grandes y centrados.
+- Botón "Volver atrás".
+- Menos espacio vacío y mejor aprovechamiento de pantalla.
+
+6. REPORTES ADMINISTRATIVOS
+Se agregó /admin/reportes con:
+- Reporte de ventas por período.
+- Reporte de inventario y existencias.
+- Reporte de videojuegos más vendidos.
+- Reporte de compras por cliente.
+- Reporte general de compras.
+- Reporte de stock bajo.
+- Reporte de juegos sin stock.
+- Reporte de ventas por categoría.
+- Reporte de ventas por consola.
+- Reporte de ingresos por método de pago.
+
+No se agregaron tablas ni migraciones nuevas.

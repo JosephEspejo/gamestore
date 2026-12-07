@@ -1,0 +1,23 @@
+GAMESTORE | ACTUALIZACIÓN DE DISEÑO Y CATÁLOGO
+
+- Tema claro y oscuro: nueva paleta semántica para compra, biblioteca, inicio, catálogo, navegación y vistas de gestión. Menos emojis decorativos.
+- Portada con juego destacado, pago con selección visible del método y biblioteca con códigos legibles.
+- Componente común resources/views/components/store-pagination.blade.php: catálogo, ventas, clientes y mis compras. Conserva filtros; sin referencias a vendor.pagination.gamestore.
+- Base SQLite incluida: 37 videojuegos (13 anteriores + 24 nuevos); se conservaron las 7 compras, los 7 detalles, los 4 usuarios y los 3 pagos de la copia recibida. Los precios, stock y códigos DEMO-GS de los nuevos juegos son datos de demostración, no licencias reales. Las portadas nuevas dependen de URLs externas, con imagen local de respaldo.
+- Seeder CatalogoAmpliadoSeeder: añade los juegos a otra copia de la base sin reemplazar las compras ni juegos existentes. No requiere nuevas migraciones.
+
+INICIAR (PowerShell, desde la carpeta que contiene artisan):
+  composer install
+  php artisan optimize:clear
+  php artisan serve
+Abrir http://127.0.0.1:8000. Se incluyen assets compilados para arrancar sin Vite.
+Si desea modificar los estilos:
+  npm.cmd install
+  npm.cmd run dev
+(usar otra terminal para php artisan serve).
+Para cargar únicamente el catálogo ampliado en una base existente, realizar una copia de seguridad de la base y ejecutar:
+  php artisan db:seed --class=CatalogoAmpliadoSeeder
+No ejecutar migrate:fresh: eliminaría las tablas y compras actuales.
+No publicar el .env ni la base con datos reales en GitHub.
+
+VERIFICACIONES: sintaxis de PHP, JavaScript y CSS; compilación de 40 vistas Blade; rutas Laravel; renderizado de cinco pantallas con datos de prueba y revisión del CSS claro/oscuro en Chromium; integridad de SQLite. El entorno de revisión no tiene PDO SQLite, por lo que no se ejecutaron compras reales de extremo a extremo ni se validó la disponibilidad de portadas remotas.

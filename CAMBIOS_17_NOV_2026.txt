@@ -1,0 +1,27 @@
+CAMBIOS - 17 NOVIEMBRE 2026
+
+1. Modo claro corregido
+- Paleta clara consistente en panel de administración, reportes, formularios, tablas, alertas, tarjetas, navegación y pie de página.
+- Se mantienen intactos los colores principales del modo oscuro.
+- Se corrigieron contrastes de texto, fondos, bordes, inputs, estados de stock y botones.
+
+2. Reportes de videojuegos
+- Se mantiene el reporte de más vendidos.
+- Se añadió el reporte de videojuegos menos vendidos.
+- Los juegos con 0 ventas también aparecen entre los menos vendidos para detectar productos sin movimiento.
+
+3. Inventario
+- Los reportes muestran "Stock: X" en lugar de "X u." o "X unidades".
+- La alerta superior del administrador también usa la palabra Stock.
+
+4. Reposición rápida de stock
+- En Reportes > Reportes adicionales de rendimiento > Stock bajo se añadió "Editar stock".
+- En juegos sin stock se añadió "Añadir stock".
+- En el panel principal del administrador también se añadieron accesos rápidos para editar/reponer stock.
+- Los botones abren la edición del juego directamente en el campo Stock.
+
+CORRECCIÓN DE PAGINACIÓN (17/11/2026)
+- Se añadió resources/views/vendor/pagination/gamestore.blade.php.
+- Se corrigió el error: View [vendor.pagination.gamestore] not found.
+- La misma vista personalizada funciona en catálogo, ventas, clientes y mis compras.
+- Se añadieron estados visuales para flechas deshabilitadas y puntos suspensivos.

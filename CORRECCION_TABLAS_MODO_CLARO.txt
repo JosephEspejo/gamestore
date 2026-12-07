@@ -1,0 +1,4 @@
+Corrección de tablas de ventas y clientes en modo claro.
+Se reemplaza el fondo oscuro heredado de .tabla td por los colores del tema claro, con filas alternadas y efecto hover.
+Se actualiza resources/css/app.css y su correspondiente CSS compilado con manifest.json.
+No se cambia el modo oscuro, los controladores ni la base SQLite.

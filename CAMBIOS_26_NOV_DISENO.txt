@@ -1,0 +1,23 @@
+GAMESTORE - AJUSTES DE DISEÑO
+
+- Inicio renovado con una portada de Horizon Zero Dawn Remastered (si está disponible), acceso por plataforma y estadísticas.
+- Se conserva el listado de destacados según las ventas y novedades.
+- Portada de Resident Evil Requiem reemplazada por la cabecera publicada en Steam (app 3764200): https://store.steampowered.com/app/3764200/Resident_Evil_Requiem/
+- Ficha del videojuego más amplia, portada sin recortes, descripción y características distribuidas en dos columnas, mejor jerarquía de precios y botones.
+- Navegación más grande, selector de tema con iconos SVG, textos de catálogo, paginación y compras más legibles.
+- Ambos temas conservados. Estilos adaptados a pantallas pequeñas.
+- Se mantienen 37 videojuegos, usuarios, compras, pagos y reportes. No hay nuevas migraciones.
+- Se incluye CSS de producción actualizado y el archivo fuente.
+
+INICIO EN WINDOWS / VS CODE
+composer install
+npm.cmd install
+php artisan optimize:clear
+npm.cmd run dev
+En otra terminal: php artisan serve
+
+Si no se desea usar el servidor Vite, ejecutar npm.cmd run build y php artisan serve.
+No ejecutar migrate:fresh ni eliminar database/database.sqlite si desea conservar los datos.
+
+VALIDACIÓN
+Se compiló y validó la sintaxis de las tres vistas Blade modificadas y routes/web.php. Se comprobó el análisis del CSS y la integridad SQLite. No se realizó una prueba completa de Laravel en ejecución debido a las extensiones PHP faltantes en el entorno de revisión. Las portadas externas requieren acceso a Internet.
